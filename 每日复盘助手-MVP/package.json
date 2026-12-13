@@ -1,0 +1,13 @@
+{
+  "name": "daily-review-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "个人每日复盘助手，Node.js 与 SQLite 持久化的响应式 Web/PWA",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
